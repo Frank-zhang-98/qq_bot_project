@@ -1,0 +1,12 @@
+﻿streamlit
+qdrant-client
+rank-bm25
+requests
+python-dotenv
+pillow
+jieba
+flashrank
+nonebot2
+nonebot-adapter-onebot
+langgraph
+httpx
